@@ -1,0 +1,51 @@
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a, body {
+  font-family: "Google-sans", sans-serif;
+  font-weight: 500;
+}
+
+p {
+  font-weight: 400;
+}
+
+.bold {
+  font-weight: 500;
+}
+
+a {
+  font-weight: 400;
+}
+
+.m {
+  transform-origin: 12px 12px;
+  animation: globe-meridian 4s linear infinite;
+  vector-effect: non-scaling-stroke;
+}
+.m2 { 
+    animation-delay: -1.3s;
+}
+.m3 { animation-delay: -2.6s; }
+
+@keyframes globe-meridian {
+   from { transform: rotateY(-170deg);  }
+   to { 
+        transform: rotateY(0deg); 
+    }
+}
+
+.globe-float {
+  animation: globe-float 2.4s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate;
+}
+
+@keyframes globe-float {
+  from { transform: rotate(20deg); }
+  to   { transform: rotate(-20deg); }
+}

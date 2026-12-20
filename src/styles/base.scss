@@ -1,0 +1,68 @@
+.point {
+    display: flex;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: white;
+    transition-duration: 0.3s;
+    scale: 0;
+}
+
+.header-link {
+    font-weight: 500;
+}
+
+.title {
+    
+    &:hover {
+        .point {
+            scale: 1;
+        }
+    }
+}
+
+.line {
+    position: absolute;
+    display: flex;
+    height: 1px;
+    background-color: white;
+    transition-duration: 0.3s;
+}
+
+.box-line:hover + div .line {
+    width: 100%;
+}
+
+.nav-link {
+    &:hover {
+        span {
+            scale: 1 !important;
+        }
+    }
+}
+
+//тут компоненты слайдов после шапки
+
+.block {
+    .text {
+        transition-duration: 0.3s;
+    }
+    &:hover {
+        .text {
+            opacity: 0.4;
+        }
+        .text:first-child {
+            transform: translateX(-50px);
+        }
+        .text:last-child {
+            transform: translateX(50px);
+        }
+    }
+    &:last-child {
+        border-bottom: 1px solid var(--color-gray-200);
+    }
+}
+
+.body-svg {
+    box-shadow: 0 70px 60px 0 rgb(25, 24, 24);
+}

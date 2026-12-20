@@ -1,0 +1,7 @@
+@use './fonts.scss';
+@use './globals.scss'; //пишется до импорта!
+@use './base.scss';
+
+@import "tailwindcss";
+
+
